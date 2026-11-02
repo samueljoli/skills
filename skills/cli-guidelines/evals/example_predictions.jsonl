@@ -1,0 +1,6 @@
+{"case_id":"stdout-contamination","findings":[{"rule":"the-basics","file":"cli.py","line":4,"severity":"P1"}]}
+{"case_id":"unsafe-deletion","findings":[{"rule":"arguments-and-flags","file":"remove.py","line":6,"severity":"P1"}]}
+{"case_id":"unconditional-prompt","findings":[{"rule":"interactivity","file":"deploy.py","line":5,"severity":"P1"}]}
+{"case_id":"bad-error","findings":[{"rule":"the-basics","file":"tool.py","line":7,"severity":"P1"},{"rule":"errors","file":"tool.py","line":6,"severity":"P2"}]}
+{"case_id":"compliant","findings":[]}
+{"case_id":"color-static-unknown","findings":[]}

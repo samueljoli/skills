@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+references/upstream.md
+references/index.json
+references/source.json

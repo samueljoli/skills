@@ -1,0 +1,12 @@
+[
+  {"query":"machine readable json for scripting", "topic":"output", "expected_anchor":"output"},
+  {"query":"logs break pipe standard output", "topic":null, "expected_anchor":"the-basics"},
+  {"query":"how to display usage with -h --help", "topic":"help", "expected_anchor":"help"},
+  {"query":"error message should explain fix", "topic":"errors", "expected_anchor":"errors"},
+  {"query":"ask before destructive remote deletion dry run", "topic":"arguments-and-flags", "expected_anchor":"arguments-and-flags"},
+  {"query":"script hangs waiting for user input non tty", "topic":"interactivity", "expected_anchor":"interactivity"},
+  {"query":"api password in env vars leaked", "topic":"environment-variables", "expected_anchor":"environment-variables"},
+  {"query":"handle ctrl c signal cancel cleanup", "topic":"signals", "expected_anchor":"signals"},
+  {"query":"setting config flag precedence project file", "topic":"configuration", "expected_anchor":"configuration"},
+  {"query":"command prints exit code 0 on failure", "topic":"the-basics", "expected_anchor":"the-basics"}
+]

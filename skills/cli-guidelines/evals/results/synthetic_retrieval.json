@@ -1,0 +1,123 @@
+{
+  "corpus_chunks": 21,
+  "source_sha256": "7d9f2b5ff511b91d370398f79bcf87d9c5e57a43c29cb15432ffffa719661e49",
+  "cases": 10,
+  "retrieval_recall_at_k": 1.0,
+  "max_context_chars": 3000,
+  "max_observed_chars": 880,
+  "mean_retrieval_chars": 724,
+  "reviewer_guidelines_chars": 2926,
+  "estimated_retrieval_to_full_ratio": 0.247,
+  "note": "Character counts measure retrieval footprint, not billed model tokens. Real agent token counts need runner instrumentation.",
+  "details": [
+    {
+      "query": "machine readable json for scripting",
+      "pass": true,
+      "expected_anchor": "output",
+      "returned": [
+        "output",
+        "output",
+        "output"
+      ],
+      "chars": 640
+    },
+    {
+      "query": "logs break pipe standard output",
+      "pass": true,
+      "expected_anchor": "the-basics",
+      "returned": [
+        "the-basics",
+        "the-basics",
+        "output"
+      ],
+      "chars": 688
+    },
+    {
+      "query": "how to display usage with -h --help",
+      "pass": true,
+      "expected_anchor": "help",
+      "returned": [
+        "help",
+        "help",
+        "help"
+      ],
+      "chars": 650
+    },
+    {
+      "query": "error message should explain fix",
+      "pass": true,
+      "expected_anchor": "errors",
+      "returned": [
+        "errors",
+        "errors",
+        "the-basics"
+      ],
+      "chars": 784
+    },
+    {
+      "query": "ask before destructive remote deletion dry run",
+      "pass": true,
+      "expected_anchor": "arguments-and-flags",
+      "returned": [
+        "arguments-and-flags",
+        "arguments-and-flags",
+        "arguments-and-flags"
+      ],
+      "chars": 820
+    },
+    {
+      "query": "script hangs waiting for user input non tty",
+      "pass": true,
+      "expected_anchor": "interactivity",
+      "returned": [
+        "interactivity",
+        "interactivity",
+        "output"
+      ],
+      "chars": 721
+    },
+    {
+      "query": "api password in env vars leaked",
+      "pass": true,
+      "expected_anchor": "environment-variables",
+      "returned": [
+        "environment-variables",
+        "environment-variables",
+        "configuration"
+      ],
+      "chars": 787
+    },
+    {
+      "query": "handle ctrl c signal cancel cleanup",
+      "pass": true,
+      "expected_anchor": "signals",
+      "returned": [
+        "signals",
+        "the-basics"
+      ],
+      "chars": 512
+    },
+    {
+      "query": "setting config flag precedence project file",
+      "pass": true,
+      "expected_anchor": "configuration",
+      "returned": [
+        "configuration",
+        "errors",
+        "environment-variables"
+      ],
+      "chars": 754
+    },
+    {
+      "query": "command prints exit code 0 on failure",
+      "pass": true,
+      "expected_anchor": "the-basics",
+      "returned": [
+        "the-basics",
+        "the-basics",
+        "the-basics"
+      ],
+      "chars": 880
+    }
+  ]
+}

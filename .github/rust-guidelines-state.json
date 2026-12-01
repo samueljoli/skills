@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-01T09:20:46Z",
+  "checked_at": "2026-12-01T09:30:53Z",
   "sources": {
     "microsoft": {
       "repo": "microsoft/rust-guidelines",
       "ref": "main",
-      "sha": "9585e288d21d2da994a0550c926a09b62d79f8bd"
+      "sha": "28f83063c12243ff21247bf19f7d746328b5c293"
     },
     "rust-api": {
       "repo": "rust-lang/api-guidelines",
